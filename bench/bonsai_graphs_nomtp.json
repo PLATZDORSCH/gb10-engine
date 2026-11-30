@@ -1,0 +1,106 @@
+{
+ "essay": [
+  {
+   "prompt_tokens": 87,
+   "completion_tokens": 512,
+   "ttft_s": 0.5981005877256393,
+   "gen_tok_s": 25.541535322070352,
+   "total_tok_s": 24.848664891327534,
+   "total_s": 20.604728754609823
+  },
+  {
+   "prompt_tokens": 87,
+   "completion_tokens": 512,
+   "ttft_s": 0.5821025688201189,
+   "gen_tok_s": 25.405157889455463,
+   "total_tok_s": 24.738926628440225,
+   "total_s": 20.69612831994891
+  },
+  {
+   "prompt_tokens": 87,
+   "completion_tokens": 512,
+   "ttft_s": 0.5819523204118013,
+   "gen_tok_s": 25.300479291400205,
+   "total_tok_s": 24.640026826954596,
+   "total_s": 20.779198155738413
+  }
+ ],
+ "code": [
+  {
+   "prompt_tokens": 92,
+   "completion_tokens": 512,
+   "ttft_s": 0.5837742853909731,
+   "gen_tok_s": 25.319954384628836,
+   "total_tok_s": 24.656298412324766,
+   "total_s": 20.765485209412873
+  },
+  {
+   "prompt_tokens": 92,
+   "completion_tokens": 512,
+   "ttft_s": 0.582984771579504,
+   "gen_tok_s": 25.31340099194332,
+   "total_tok_s": 24.65103315735299,
+   "total_s": 20.769920543767512
+  },
+  {
+   "prompt_tokens": 92,
+   "completion_tokens": 512,
+   "ttft_s": 0.5848104692995548,
+   "gen_tok_s": 25.030363503351264,
+   "total_tok_s": 24.38093452065667,
+   "total_s": 21.000015383586287
+  }
+ ],
+ "essay_t1": [
+  {
+   "prompt_tokens": 87,
+   "completion_tokens": 512,
+   "ttft_s": 0.5799608984962106,
+   "gen_tok_s": 25.641419507593668,
+   "total_tok_s": 24.965069895853404,
+   "total_s": 20.508654777891934
+  },
+  {
+   "prompt_tokens": 87,
+   "completion_tokens": 512,
+   "ttft_s": 0.5844836998730898,
+   "gen_tok_s": 25.563298849501496,
+   "total_tok_s": 24.88568254143943,
+   "total_s": 20.574079057201743
+  },
+  {
+   "prompt_tokens": 87,
+   "completion_tokens": 512,
+   "ttft_s": 0.583933332003653,
+   "gen_tok_s": 25.5307406253268,
+   "total_tok_s": 24.855550733772375,
+   "total_s": 20.59902053605765
+  }
+ ],
+ "long_prompt": [
+  {
+   "prompt_tokens": 4466,
+   "completion_tokens": 512,
+   "ttft_s": 4.6162966545671225,
+   "gen_tok_s": 24.34166571290424,
+   "total_tok_s": 19.99288678205355,
+   "total_s": 25.609108158387244
+  },
+  {
+   "prompt_tokens": 4466,
+   "completion_tokens": 500,
+   "ttft_s": 4.617043441161513,
+   "gen_tok_s": 24.34786428467668,
+   "total_tok_s": 19.911073842451366,
+   "total_s": 25.111654145643115
+  },
+  {
+   "prompt_tokens": 4466,
+   "completion_tokens": 512,
+   "ttft_s": 4.61659777816385,
+   "gen_tok_s": 24.428862025101008,
+   "total_tok_s": 20.05132072961421,
+   "total_s": 25.534477598965168
+  }
+ ]
+}

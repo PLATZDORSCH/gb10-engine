@@ -1,0 +1,47 @@
+# Build output (zig build); .zig-cache alone grows to many GB
+zig-out/
+.zig-cache/
+zig-cache/
+*.cubin
+
+# Model weights: never part of the repository (see README for where they live)
+*.safetensors
+*.safetensors.index.json
+*.gguf
+*.pt
+*.pth
+*.bin.index.json
+
+# Large generated reference data (build.zig: test-tokenizer-full, test-qwen-tokenizer-full)
+tests/golden-full/
+tests/golden-full-qwen/
+
+# Per-visit tensor dumps (check --dump DIR) and reference dumps (--force DIR)
+dumps/
+dump/
+
+# Profiler output (Nsight Systems / Nsight Compute)
+*.nsys-rep
+*.qdrep
+*.ncu-rep
+*.sqlite
+
+# Logs of local server and benchmark runs (machine-specific)
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local environment, credentials and editor state
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
